@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -16,3 +17,7 @@ Note: This will impact Vite dev & build performances.
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# TheBlogApp
+TheBlogApp is a full-stack blog management platform that enables users to create, edit, and manage blog posts with rich text formatting and image uploads. The application provides a seamless content creation experience with secure authentication and real-time data management.
+>>>>>>> ceefe122a8635ba6eabbf14f8834e80af64f51fb
